@@ -1,0 +1,292 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!--
+    Microsoft ResX Schema 
+
+    Version 2.0
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
+    associated with the data types.
+
+    Example:
+
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+
+    There are any number of "resheader" rows that contain simple
+    name/value pairs.
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
+    mimetype set.
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
+    extensible. For a given mimetype the value must be set accordingly:
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
+    read any of the formats listed below.
+
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a" />
+  <data name="pictureBox3.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+</value>
+  </data>
+  <data name="textBox12.Text" xml:space="preserve">
+    <value>"     İnsanı insan ile birlikte insanca anlatma sanatı olan tiyatro, günümüzde oyuncuların kendilerini gösterebilecekleri en önemli alanlardan birisidir. Anlayabilme, kavrayabilme ve değerlendirme yetenekleri geliştirmesi gereken tiyatro oyuncularının bir bütün içerisinde tiyatro eğitimlerini almaları gereklidir.
+
+     Tiyatro Eğitimimizin Amacı
+
+Tiyatronun kişiye sevdirilmesi, dayanışma ruhunun ortaya çıkartılması, kültür ve sanat alanında seviyeli kişiler yetiştirilmesi için bizler de Atabu Ajans olarak sizlere tiyatro eğitimlerimizi profesyonel anlamda sunmaktayız.
+
+Tiyatro eğitimlerimizdeki amaç yalnızca tiyatro sanatına değil diğer tüm sanat dallarına kişilerin dikkatini ve ilgisini çekebilmektir. Kültürel ve sanatsal anlamda bireysel gelişiminize katkı sağlayarak oyunculuğu bir iş ve meslek olarak icra edebilmeniz için gerekli olan alt yapıyı sizlere sağlıyoruz.
+
+     Eğitim Programı İçeriği
+
+Başarılı bir oyuncunun sahip olması gereken tüm özellikleri sizlere sunmayı hedeflediğimiz oyunculuk eğitimimizde uzman eğitmenlerimiz sizlere sahne ve beden dilinin kullanımı, kamera oyunculuğu, diksiyon, doğaçlama ve doğru nefes tekniklerini etkili bir şekilde öğretmektedir.
+
+Çağımızın gerekliliklerine uygun olarak verilen oyunculuk eğitimleri sonrasında sahne sanatlarında yer alabilme ve başarılı bir oyuncu olabilme hayallerinizi hayata geçirmeye başlayabilirsiniz."</value>
+  </data>
+  <data name="pictureBox2.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+</value>
+  </data>
+  <data name="textBox8.Text" xml:space="preserve">
+    <value>"     Eğitim Programı İçeriği
+
+Başarılı bir oyuncunun sahip olması gereken tüm özellikleri sizlere sunmayı hedeflediğimiz oyunculuk eğitimimizde uzman eğitmenlerimiz sizlere sahne ve beden dilinin kullanımı, kamera oyunculuğu, diksiyon, doğaçlama ve doğru nefes tekniklerini etkili bir şekilde öğretmektedir.
+
+Çağımızın gerekliliklerine uygun olarak verilen oyunculuk eğitimleri sonrasında sahne sanatlarında yer alabilme ve başarılı bir oyuncu olabilme hayallerinizi hayata geçirmeye başlayabilirsiniz.
+
+Eğitim Süresi
+
+Haftanın 2 günü, günde 3 saatlik eğitimler ile haftada 6 saat olmak üzere 96 saatlik eğitim verilmektedir. Toplam süre 16 hafta, yani 4 aydır. "</value>
+  </data>
+  <data name="pictureBox1.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+    <value>
+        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
+</value>
+  </data>
+  <data name="textBox1.Text" xml:space="preserve">
+    <value>"     Diksiyon Eğitimi
+
+Diksiyon Eğitimi ve duruş eğitimlerimiz profesyonel eğitim kadromuz ile birlikte sizlere verilmektedir. Her biri profesyonel olarak spikerlik, seslendirmen, tiyatro oyunculuğu ve film oyunculuğu gibi alanlarda tecrübeli olan eğitmenlerimiz diksiyon eğitimlerinde sizlere etkili iletişim kurabilme ve dinleme eğitimlerini de sunmaktadırlar.
+
+Her yaş grubuna hitap eden eğitim programımız gündelik hayatın en önemli parçası olan iletişim ve etkili konuşabilme yeteneğinin kişilere aşınabilmesini hedefleyerek geliştirilmiştir.
+
+     Eğitim Programında Neler Var?
+
+Güzel ve etkileyici konuşabilmek, ses yapısını inceleyebilmek, hitabet sanatının temel gereksinimlerini yerine getirebilmek ve etkili bir şekilde dili kullanabilmek sizlere uzman kadromuz eşliğinde öğretilmektedir.
+
+     Kariyerinizde ve Yaşantınızda Daha Başarılı Olabilirsiniz
+
+Konuşmanızın ve diksiyonunuzun düzelmesi oyunculuk hayatınız ve kariyerinizde size yardımcı olurken, aynı zamanda gündelik hayatınızda da insan ilişkilerinizde daha başarılı olabilme konularında da yardımcı olur.
+
+     Eğitim Süresi
+
+Haftanın 2 Günü, günde 3 saati eğitmler ile haftada 6 saat olmak üzere 30 saatlik eğitim verilmektedir. Toplam süre 5 haftadır. "</value>
+  </data>
+</root>
